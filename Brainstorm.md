@@ -1,0 +1,1 @@
+1. Theo như t thấy thì game nào có nhiều level thường thành công. Vì nó retain được users. Người chơi tò mò muốn biết có gì sau level hiện tại. Còn game mà 1 level thì hên xui, giống angry bird là hên, còn mấy ngàn game fail vì lý do như vậy, chơi chán, cả game và app nói chung.
