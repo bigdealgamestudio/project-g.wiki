@@ -1,0 +1,1 @@
+1. Implement the gravity feature - [Link to issue](https://github.com/bigdealgamestudio/project-g/issues/6) - Status: done
